@@ -1,1 +1,1 @@
-<https://github.com/hevyweb/snake/index.php>.
+.
